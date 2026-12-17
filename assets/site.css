@@ -329,3 +329,23 @@ h3 { margin-bottom: 10px; font-size: 18px; font-weight: 500; line-height: 1.35; 
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* Editorial speaker positioning: retain existing site typography, images and palette. */
+h1.brand-thesis { font-size: clamp(44px, 4.8vw, 66px); line-height: 1.04; }
+.brand-intro p { color: var(--muted); }
+.talk-list { border-top: 1px solid var(--line); }
+.talk { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 92px); padding: 48px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 110px; }
+.talk-heading h3 { font-family: var(--serif); font-size: clamp(36px, 4vw, 55px); font-weight: 400; line-height: 1; }
+.talk-subtitle { color: var(--muted); font-size: 18px; }
+.talk-heading blockquote { margin: 28px 0 0; color: var(--blue-dark); font-family: var(--serif); font-size: clamp(26px, 3vw, 36px); font-style: italic; line-height: 1.12; }
+.talk-body p, .talk-body li, .bio-copy p { color: var(--muted); font-size: 16px; line-height: 1.75; }
+.talk-body h4 { margin: 24px 0 10px; font-size: 16px; font-weight: 500; }
+.talk-body ul { margin: 0 0 24px; padding-left: 1.25em; }
+.talk-body li + li { margin-top: 5px; }
+.talk-audience { border-top: 1px solid var(--line); padding-top: 15px; }
+.engagement-formats { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.engagement-formats li { padding: 18px 12px; border-bottom: 1px solid var(--line); color: var(--blue-dark); }
+.bio-layout { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(24px,6vw,84px); }
+.bio-questions { margin: 28px 0; border-left: 2px solid var(--gold); padding-left: 24px; }
+.bio-questions p { color: var(--blue-dark); font-family: var(--serif); font-size: 27px; line-height: 1.3; }
+@media (max-width: 720px) { h1.brand-thesis { font-size: clamp(42px, 10vw, 56px); } .talk, .bio-layout, .engagement-formats { grid-template-columns: 1fr; } .talk { gap: 22px; padding: 36px 0; } }
