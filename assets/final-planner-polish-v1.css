@@ -1,0 +1,15 @@
+/* Final planner-experience refinements: preserve existing desktop design and assets. */
+.inquiry-v4 .mobile-inquiry-link { display: none; }
+.inquiry-v4 #inquiry { scroll-margin-top: 100px; }
+@media (max-width: 900px) {
+  .inquiry-v4 .mobile-inquiry-link { display: inline-flex; margin: 0 0 26px; }
+}
+@media (max-width: 720px) {
+  .offer-banner { display: block; padding: 9px 20px; line-height: 1.5; }
+  .offer-banner span { display: inline; margin-left: 3px; }
+  .speaking-hero .hero-copy { padding: 34px 7% 38px; }
+  .speaking-hero h1.brand-thesis { margin-bottom: 18px; }
+  .speaking-hero .lede { font-size: 15.5px; line-height: 1.6; margin-bottom: 22px; }
+  .speaking-hero .hero-image.speaking { order: 0; min-height: 0; aspect-ratio: 1151 / 1730; background-size: contain; background-position: center; background-repeat: no-repeat; }
+  .speaking-hero .actions { align-items: flex-start; }
+}
